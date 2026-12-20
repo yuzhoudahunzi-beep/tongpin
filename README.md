@@ -14,6 +14,12 @@
 
 <p align="center">OOPZ 的共享音频是把声音转成流传给别人，所以总有延迟；<br>同频听不传音频流，只在每个人自己的电脑上放歌，然后把「播到第几秒」对齐。</p>
 
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-v2.0.0-E4572E?style=for-the-badge&labelColor=17150F" alt="下载安装包"></a>
+  <a href="../../blob/main/docs/USER_GUIDE.md"><img src="https://img.shields.io/badge/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-USER__GUIDE-17150F?style=for-the-badge" alt="用户手册"></a>
+  <a href="../../blob/main/docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84-ARCHITECTURE-17150F?style=for-the-badge" alt="技术架构"></a>
+</p>
+
 ---
 
 ## 📸 界面
@@ -53,7 +59,7 @@
 
 ### 方式 A：下载安装包（推荐）
 
-1. 到本仓库的 [**Releases**](../../releases/latest) 页面下载 `同频听_安装包_v2.0.exe`
+1. 到本仓库的 [**Releases**](../../releases/latest) 页面下载 `TongPin_Setup_v2.0.exe`（就是 `同频听_安装包_v2.0.exe`，Release 资产名用英文避免乱码）
 2. 双击安装 → 桌面上会出现「同频听」快捷方式（默认装在 `%LOCALAPPDATA%\Programs\同频听`，不需要管理员权限）
 3. 打开它，会自动弹出界面 `http://127.0.0.1:8765` 并在托盘常驻
 
