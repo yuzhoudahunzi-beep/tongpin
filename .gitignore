@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+out/
+*.exe
+*.zip
+
+# 本地配置 / 日志 / 运行期文件
+*.log
+config.json
+.tongpin/
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/

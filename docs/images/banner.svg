@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="同频听 · 一起听 —— 谁点歌，全房间的汽水音乐一起切到那首、一起从头播">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF8EF"/>
+      <stop offset="1" stop-color="#EFE9DA"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E4572E" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#E4572E" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#17150F" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="round"><rect x="0" y="0" width="1200" height="360" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+
+    <!-- 背景声波（同一段波形，两条轨道上下对齐 = 同频） -->
+    <g opacity="0.9" transform="translate(285 0)">
+      <path d="M560 196
+               C 590 196, 596 150, 616 150 S 646 220, 668 220 S 700 120, 724 120 S 756 244, 780 244 S 812 138, 838 138 S 870 206, 894 206 S 926 158, 950 158 S 982 196, 1010 196 S 1056 170, 1100 180 S 1150 196, 1200 196"
+            fill="none" stroke="url(#wave)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M560 232
+               C 590 232, 596 186, 616 186 S 646 256, 668 256 S 700 156, 724 156 S 756 280, 780 280 S 812 174, 838 174 S 870 242, 894 242 S 926 194, 950 194 S 982 232, 1010 232 S 1056 206, 1100 216 S 1150 232, 1200 232"
+            fill="none" stroke="url(#wave)" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g fill="#17150F" opacity="0.10" transform="translate(285 0)">
+      <rect x="600" y="214" width="5" height="18" rx="2.5"/>
+      <rect x="640" y="205" width="5" height="34" rx="2.5"/>
+      <rect x="690" y="212" width="5" height="22" rx="2.5"/>
+      <rect x="740" y="200" width="5" height="42" rx="2.5"/>
+      <rect x="800" y="210" width="5" height="26" rx="2.5"/>
+      <rect x="860" y="203" width="5" height="36" rx="2.5"/>
+      <rect x="920" y="213" width="5" height="20" rx="2.5"/>
+      <rect x="980" y="208" width="5" height="28" rx="2.5"/>
+      <rect x="1040" y="212" width="5" height="22" rx="2.5"/>
+      <rect x="1100" y="204" width="5" height="34" rx="2.5"/>
+    </g>
+
+    <!-- logo mark -->
+    <circle cx="112" cy="112" r="56" fill="#17150F"/>
+    <text x="112" y="112" text-anchor="middle" dominant-baseline="central"
+          font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif"
+          font-size="60" font-weight="700" fill="#FFFDF7">听</text>
+
+    <!-- 标题 -->
+    <text x="196" y="96" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif"
+          font-size="68" font-weight="800" fill="#17150F" letter-spacing="2">同频听</text>
+    <text x="432" y="96" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif"
+          font-size="28" font-weight="700" fill="#E4572E" letter-spacing="4">一起听</text>
+    <text x="198" y="146" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif"
+          font-size="25" fill="#5C5646" letter-spacing="0.5">谁点歌，全房间的汽水音乐一起切到那首、一起从头播</text>
+
+    <!-- 特性标签 -->
+    <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" font-weight="600">
+      <rect x="70" y="258" width="176" height="44" rx="22" fill="#17150F"/>
+      <text x="158" y="286" text-anchor="middle" fill="#FFFDF7">不传音频流 · 0 延迟</text>
+      <rect x="262" y="258" width="150" height="44" rx="22" fill="#FFFDF7" stroke="#DCD5C2"/>
+      <text x="337" y="286" text-anchor="middle" fill="#17150F">不用 SMTC</text>
+      <rect x="428" y="258" width="182" height="44" rx="22" fill="#FFFDF7" stroke="#DCD5C2"/>
+      <text x="519" y="286" text-anchor="middle" fill="#17150F">Windows 桌面 exe</text>
+      <rect x="626" y="258" width="158" height="44" rx="22" fill="#FBE7DF" stroke="#E9A48C"/>
+      <text x="705" y="286" text-anchor="middle" fill="#C4431F">汽水音乐点歌</text>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="27" fill="none" stroke="#E3DDCB" stroke-width="3"/>
+</svg>

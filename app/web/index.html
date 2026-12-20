@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同频听 · 一起听</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <span class="mark">听</span>
+      <div class="brandtext">
+        <h1>同频听 <em>一起听</em></h1>
+        <p class="sub">谁点歌，全房间的汽水音乐一起切到那首、一起从头播</p>
+      </div>
+    </div>
+    <div class="pill off" id="connPill"><i></i><span id="connText">未连接</span></div>
+  </header>
+
+  <!-- 房间 -->
+  <section class="card">
+    <div class="cap"><span>房间</span><span class="tiny" id="roomHint"></span></div>
+
+    <div id="joinBox">
+      <div class="form">
+        <label>昵称<input id="inName" maxlength="16" placeholder="阿蓝" autocomplete="off"></label>
+        <label>房间码<input id="inRoom" maxlength="12" placeholder="5 位字母数字" autocapitalize="characters" autocomplete="off"></label>
+      </div>
+      <div class="btnrow">
+        <button class="btn primary" id="btnCreate">创建房间</button>
+        <button class="btn" id="btnJoin">加入房间</button>
+      </div>
+      <div class="msg" id="joinMsg"></div>
+      <details class="adv">
+        <summary>服务器地址（和不同 Wi-Fi 的朋友一起听时填同一个）</summary>
+        <div class="row">
+          <input id="inServer" placeholder="ws://127.0.0.1:8790/ws" autocomplete="off">
+          <button class="btn small" id="btnSaveServer">保存</button>
+        </div>
+        <p class="hint">同一个 Wi-Fi：朋友填 <b id="lanHint">ws://你的IP:8790/ws</b>（本机服务器已自动开启）</p>
+        <p class="hint" id="localSrvHint" hidden></p>
+      </details>
+    </div>
+
+    <div id="roomBox" hidden>
+      <div class="codebox">
+        <div class="codeleft"><span class="k">房间码</span><span class="code" id="roomCode">—</span></div>
+        <button class="btn small" id="btnCopy">复制邀请</button>
+        <button class="btn small ghost" id="btnLeave">退出房间</button>
+      </div>
+      <div class="members" id="members"></div>
+    </div>
+  </section>
+
+  <!-- 一起听 -->
+  <section class="card listen" id="listenCard" hidden>
+    <div class="cap"><span>一起听</span><span class="tiny" id="byText"></span></div>
+
+    <div id="nowEmpty" class="empty">
+      还没人点歌。在汽水音乐里找到想听的歌 → 歌曲右侧「⋯」→ 分享 → 复制链接 → 粘贴到下面，点「点歌」——全房间的汽水音乐就会一起切过去。
+    </div>
+
+    <div id="nowBody" hidden>
+      <div class="platine"><span class="pdot"></span><span>汽水音乐</span><span class="tiny" id="nowState"></span></div>
+      <div class="song" id="songTitle">—</div>
+      <div class="artist" id="songArtist">—</div>
+
+      <div class="driftwrap">
+        <div class="driftnum" id="driftNum">—</div>
+        <div class="driftlabel" id="driftLabel">我和房间的进度差</div>
+      </div>
+
+      <div class="bars">
+        <div class="barrow"><span class="tagn">房间</span><div class="bar"><div class="fill host" id="roomFill"></div></div><span class="t" id="roomPos">00:00</span></div>
+        <div class="barrow"><span class="tagn">我</span><div class="bar"><div class="fill" id="myFill"></div></div><span class="t" id="myPos">00:00</span></div>
+      </div>
+    </div>
+
+    <div class="note" id="note"></div>
+
+    <div class="pickrow">
+      <input id="inPick" placeholder="粘贴汽水音乐分享链接，例如 https://qishui.douyin.com/s/xxxx/" autocomplete="off">
+      <button class="btn primary" id="btnPick">点歌 · 全员切歌</button>
+    </div>
+    <div class="msg" id="pickMsg"></div>
+
+    <div class="btnrow">
+      <button class="btn" id="btnPause">暂停全员</button>
+      <button class="btn" id="btnAlign" title="立刻重新检查一次偏差">立即对齐</button>
+      <button class="btn toggle" id="btnAuto">自动对齐</button>
+    </div>
+  </section>
+
+  <footer class="foot">
+    任何人点歌 → 服务器广播 → 每台电脑的汽水音乐被 <code>luna://</code> 链接切到同一首、同时从头播；
+    谁先出声谁就等一下稍慢的那位（微暂停几十到几百毫秒）——不传音频流，所以没有 OOPZ 那种延迟。<br>
+    本机进度不用 SMTC：读汽水窗口里的播放时间（UI Automation）。
+  </footer>
+
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

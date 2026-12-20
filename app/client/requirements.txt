@@ -1,0 +1,8 @@
+# 同频听 客户端依赖（Windows 10/11）
+aiohttp>=3.9
+# ↓ 窗口识别用（不用 SMTC 的备用方式）；某个装不上不影响其他功能，会自动退化
+pycaw>=20240210 ; sys_platform == "win32"
+psutil>=5.9 ; sys_platform == "win32"
+uiautomation>=2.0.18 ; sys_platform == "win32"
+# ↓ SMTC 方式（可选，Python 3.13+ 没有 winsdk 包，就不装）
+winsdk>=1.0.0b10 ; sys_platform == "win32" and python_version < "3.13"
